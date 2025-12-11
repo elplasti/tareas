@@ -1,0 +1,5 @@
+{
+  "name": "Gestor de Tareas Jefa-Empleado",
+  "description": "Una aplicación de gestión de tareas colaborativa diseñada para priorizar el flujo de trabajo entre supervisores y empleados, con chat integrado y asistencia de IA.",
+  "requestFramePermissions": []
+}
